@@ -5,7 +5,7 @@ fork/branch, commit, push, and open a PR.
 
 ## What this project does
 
-It doesnt do much — its just here to practice the PR process.
+It doesn't do much — it's just here to practice the PR process.
 
 ## Usage
 
